@@ -13,9 +13,7 @@ typedef vec<int> vi;
 #define all(x) begin(x), end(x)
 #define sz(x) (int)(x).size()
 
-void solve() {
-    
-}
+void solve() {}
 
 int32_t main() {
     ios::sync_with_stdio(0); cin.tie(0);
